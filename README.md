@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Roll A Stickman! (v2.7.5) Release Notes & 15-Second Setup Guide (`https://shuvashishdas.com/r/roll-a-stickman-script`)**](https://shuvashishdas.com/r/roll-a-stickman-script)
+### [**⬇ Open Roll A Stickman! (v2.7.5) Release Notes & 15-Second Setup Guide (`https://rateclue.com/r/roll-a-stickman-script`)**](https://rateclue.com/r/roll-a-stickman-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
